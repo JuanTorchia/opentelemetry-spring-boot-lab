@@ -1,0 +1,12 @@
+name: Pregunta
+description: Preguntar sobre setup, resultados o metodología.
+title: "[Pregunta]: "
+labels: [question, needs-triage]
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: Pregunta
+      description: Incluí la sección del README y los comandos que ya probaste.
+    validations:
+      required: true

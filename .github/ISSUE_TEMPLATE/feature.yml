@@ -1,0 +1,17 @@
+name: Proponer una mejora
+description: Proponer una mejora acotada antes de implementarla.
+title: "[Mejora]: "
+labels: [enhancement, needs-triage]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problema y evidencia
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Resultado mínimo útil
+    validations:
+      required: true

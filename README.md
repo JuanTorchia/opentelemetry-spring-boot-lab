@@ -1,6 +1,10 @@
 # OpenTelemetry Spring Boot Lab
 
+[![CI](https://github.com/JuanTorchia/opentelemetry-spring-boot-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/JuanTorchia/opentelemetry-spring-boot-lab/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
 Laboratorio reproducible para convertir una tesis editorial sobre logs y traces en evidencia ejecutable.
+
+**Resultado:** los escenarios versionados muestran cómo el trace separa DB, downstream, pool y transformación cuando el log final sólo dice OK. Reproducí el diagnóstico desde [examples](examples/README.md).
 
 Articulo relacionado / Related article:
 

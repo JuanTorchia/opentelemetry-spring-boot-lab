@@ -1,0 +1,25 @@
+name: Reportar un bug
+description: Informar un problema reproducible.
+title: "[Bug]: "
+labels: [bug, needs-triage]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Versión o commit
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Entorno
+      placeholder: OS, runtime, browser o versión de contenedor
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Reproducción mínima
+      description: Incluí entrada de ejemplo, comandos, resultado esperado y resultado actual.
+    validations:
+      required: true
