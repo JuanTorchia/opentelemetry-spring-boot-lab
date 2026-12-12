@@ -24,11 +24,11 @@ New-Item -ItemType Directory -Force -Path $ResultsDir, $RawDir, $AssetsDir, $Too
 $AppPort = 18080
 $AppUrl = "http://localhost:$AppPort"
 $JaegerUrl = "http://localhost:16686"
-$AgentPath = Join-Path $ToolsDir "opentelemetry-javaagent.jar"
+$AgentVersion = "2.34.0"
+$AgentPath = Join-Path $ToolsDir "opentelemetry-javaagent-$AgentVersion.jar"
 $JarPath = Join-Path $Root "target\opentelemetry-spring-boot-lab-0.1.0.jar"
 $AppLog = Join-Path $LogDir "app-$Mode-$Size.out.log"
 $AppErrLog = Join-Path $LogDir "app-$Mode-$Size.err.log"
-$AgentVersion = "2.9.0"
 
 function Wait-Http($Url, $Seconds) {
     $deadline = (Get-Date).AddSeconds($Seconds)
